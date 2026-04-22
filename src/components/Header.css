@@ -1,0 +1,31 @@
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100vw;
+    height: 17vh;
+    margin-right: 25px;
+    margin-bottom: 10px;
+}
+
+.header-container .applogo {
+    margin-left: 25px;
+}
+
+.header-container img {
+    width: 300px;
+    height: 100px;
+}
+
+.header-container a {
+    text-decoration: none;
+    background-color: #fff;
+    color: #000;
+    padding: 10px;
+    border-radius: 0.8rem;
+    margin-right: 10px;
+}
+
+.header-container a:hover {
+    background-color: #d8d8d8;
+}

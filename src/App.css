@@ -1,0 +1,14 @@
+.container {
+    background-color: #090e22;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.view-container {
+    width: 400px;
+    min-height: 60vh;
+    background-color: #1d1e33;
+    border-radius: 0.4rem;
+}

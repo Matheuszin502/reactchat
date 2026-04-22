@@ -1,0 +1,53 @@
+.chatmenu-container {
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding-top: 2rem;
+}
+
+.chatmenu-container h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.chatmenu-container p {
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+.chatmenu-container button {
+    text-align: start;
+    height: 40px;
+    padding-left: 15px;
+    background-color: #1d1e33;
+    color: #fff;
+    border: none;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.chatmenu-container button:hover {
+    background-color: #232435;
+}
+
+.chatmenu-container a {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+}
+
+.chatmenu-container input {
+    display: none;
+    text-align: start;
+    height: 40px;
+    padding-left: 15px;
+    background-color: #1d1e33;
+    border: none;
+    color: #fff;
+    font-size: 17px;
+}
+
+.chatmenu-container input:focus {
+    outline: none;
+}

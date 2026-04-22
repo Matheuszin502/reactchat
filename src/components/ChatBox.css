@@ -1,0 +1,71 @@
+.chatbox-container .chatbox-navbar {
+    padding-left: 5px;
+    margin-bottom: 20px;
+}
+
+.chatbox-container .chatbox-navbar button {
+    background-color: #1d1e33;
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    width: 50px;
+    height: 50px;
+    font-size: 25px;
+    padding: 5px;
+}
+
+.chatbox-container .chatbox-navbar button:hover {
+    background-color: #232435;
+}
+
+.chatbox-container .chatbox-content {
+    color: #fff;
+    padding: 0 2rem 2rem 2rem;
+}
+
+.chatbox-container h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.chatbox-container .form-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.chatbox-container .form-content input {
+    padding: 0.5rem
+}
+
+.chatbox-container .msgbox {
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+    height: 250px;
+    border: none;
+    border-radius: 0.5rem;
+}
+
+.chatbox-container .msgbox-list {
+    list-style: none;
+    color: #232435;
+    padding: 10px;
+    font-size: 16px;
+}
+
+.chatbox-container .send-msg-container {
+    display: flex;
+    justify-content: center;
+}
+
+.chatbox-container #send-msg {
+    width: 250px;
+    border: none;
+    border-radius: 0.5rem;
+}
+
+.chatbox-container #send-msg:focus {
+    outline: none;
+}
